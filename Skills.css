@@ -1,0 +1,52 @@
+#s{
+  background-image: url('/bg2.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin-top: -140px;
+  padding-bottom: 35px;
+}
+
+.skill
+{  
+   display: flex;
+   flex-direction: row;
+   margin-left: 155px; 
+   
+}
+
+.title2
+{
+  font-family: Mulish, sans-serif;
+  font-size: 110px;
+  font-weight: 5;
+  margin-left: 280px;
+  
+}
+
+.text{
+
+  display:  flex;
+  flex-direction: column ;
+  
+}
+
+.photo{
+  height: 450px;
+  width: 830px;
+  margin-top: -100px;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    margin-left: 361px; 
+    margin-top: 25px;
+    width: 653px;
+    margin-bottom: -60px;
+
+}
+
+

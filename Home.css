@@ -1,0 +1,72 @@
+.home-container {
+    display: flex;
+    flex-direction: column;    
+    margin-top: -50px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 10px;        /* preserved spacing without shrinking background */
+    padding-right: 198px;      /* preserved spacing without shrinking background */
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    
+}
+
+.home-content {
+    display: flex;
+    gap: 10px;
+}
+
+.home-image {
+    width: 435px; 
+    height: 170px;  
+    
+}
+
+p{
+    font-family: Mulish;
+    font-size: 10px;
+    font-weight: light;
+    
+}
+
+.title
+{
+    font-family: Mulish;
+    font-size: 110px;
+    font-weight: 100;
+}
+
+.home-text{
+    margin-top: -10px;   
+}
+
+.line1{
+    margin-bottom: -30px;
+    margin-left: 10px;
+}
+
+.line2
+{
+    margin-bottom: -35px;
+    margin-left: 10px;
+}
+
+.line3{
+    margin-left: 10px;
+}
+
+.icon-container {
+    display: flex;
+    gap: 15px; /* Space between icons */
+    margin-left: 300px !important;
+    margin-top: -2px !important;
+}
+
+.icon-container a {
+    font-size: 20px; /* Icon size */
+    color: white; /* Default icon color */
+    text-decoration: none;    
+    
+}
+

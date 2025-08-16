@@ -1,0 +1,70 @@
+#p{
+  background-image: url('/bg2.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  
+  
+}
+
+.p{
+  font-family: Mulish;
+  font-size: 22px;
+  font-weight: 800;
+  
+  
+}
+
+.skill
+{
+   
+   display: flex;
+   flex-direction: row;
+   margin-left: 155px; 
+   margin-top: -50px;
+}
+
+.title2
+{
+  font-family: Mulish, sans-serif;
+  font-size: 110px;
+  font-weight: 5;
+  margin-bottom: -60px;
+  margin-left: 280px;
+  margin-top: 200px;
+  
+}
+
+.text{
+  /* margin-top: -90px;  */
+  display:  flex;
+  flex-direction: column ;
+  
+}
+
+/* .c1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -10px;
+  border-right: 1px solid #000;
+  
+}
+
+.c2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -10px;
+} */
+
+.photo{
+  height: 450px;
+  width: 830px;
+  padding-top: 30px;
+}
+
+
+
+
